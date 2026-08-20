@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Account 360" icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            <p><strong>{accountName}</strong></p>
+            <p>Industry: {industry}</p>
+            <lightning-formatted-number
+                value={annualRevenue}
+                format-style="currency"
+                currency-code="USD">
+            </lightning-formatted-number>
+            <template lwc:if={hasContacts}>
+                <ul>
+                    <template for:each={contacts} for:item="contact">
+                        <li key={contact.Id}>{contact.Name}</li>
+                    </template>
+                </ul>
+            </template>
+            <template lwc:else>
+                <p>No contacts yet.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

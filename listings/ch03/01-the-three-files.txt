@@ -1,0 +1,8 @@
+force-app/
+└── main/
+    └── default/
+        └── lwc/
+            └── account360/
+                ├── account360.html
+                ├── account360.js
+                └── account360.js-meta.xml

@@ -1,0 +1,5 @@
+contacts = [
+    { Id: '1', Name: 'Ada Stone' },
+    { Id: '2', Name: 'Ben Rivera' },
+    { Id: '3', Name: 'Cleo Park' }
+];

@@ -1,0 +1,26 @@
+<!-- Chapter 5 exercises
+     1. Bind headerLabel to the card title
+     2. Show @api recordId temporarily so you can confirm Salesforce set it
+     3. Search box + filteredContacts -->
+<template>
+    <lightning-card title={headerLabel} icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            <p>recordId: {recordId}</p>
+            <lightning-input
+                label="Search contacts"
+                value={searchTerm}
+                onchange={handleSearchChange}>
+            </lightning-input>
+            <template lwc:if={hasContacts}>
+                <ul>
+                    <template for:each={filteredContacts} for:item="contact">
+                        <li key={contact.Id}>{contact.Name}</li>
+                    </template>
+                </ul>
+            </template>
+            <template lwc:else>
+                <p>No contacts yet.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

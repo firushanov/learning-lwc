@@ -1,0 +1,10 @@
+<!-- Chapter 12 exercise 1 — reproduce "Cannot read properties of undefined",
+     then guard the markup so it only renders after data exists. -->
+<template>
+    <lightning-card title="Account 360" icon-name="standard:account">
+        <!-- Broken: {account.data.fields.Name.value} throws if data is undefined. -->
+        <template lwc:if={account.data}>
+            <p>{name}</p>
+        </template>
+    </lightning-card>
+</template>

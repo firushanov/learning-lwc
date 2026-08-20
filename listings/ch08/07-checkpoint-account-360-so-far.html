@@ -1,0 +1,29 @@
+<template>
+    <lightning-card title={headerLabel} icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            <p>Industry: {industry}</p>
+            <lightning-formatted-number
+                value={annualRevenue}
+                format-style="currency"
+                currency-code="USD">
+            </lightning-formatted-number>
+            <lightning-input
+                label="Search contacts"
+                value={searchTerm}
+                onchange={handleSearchChange}>
+            </lightning-input>
+            <template lwc:if={hasContacts}>
+                <ul>
+                    <template for:each={filteredContacts} for:item="contact">
+                        <li key={contact.Id}>{contact.Name}</li>
+                    </template>
+                </ul>
+            </template>
+            <template lwc:else>
+                <p>No contacts yet.</p>
+            </template>
+            <lightning-button label="Refresh" onclick={handleRefresh}>
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

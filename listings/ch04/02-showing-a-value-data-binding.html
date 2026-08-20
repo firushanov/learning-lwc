@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Account 360" icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            <p><strong>{accountName}</strong></p>
+            <p>Industry: {industry}</p>
+            <lightning-formatted-number
+                value={annualRevenue}
+                format-style="currency"
+                currency-code="USD">
+            </lightning-formatted-number>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,7 @@
+Query contacts
+↓
+List<Contact>
+↓
+JavaScript array
+↓
+contacts[0]

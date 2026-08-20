@@ -1,0 +1,44 @@
+<template>
+    <lightning-card title={headerLabel} icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            <lightning-record-edit-form
+                record-id={recordId}
+                object-api-name="Account"
+                onsuccess={handleSuccess}>
+                <lightning-input-field field-name="Industry"></lightning-input-field>
+                <lightning-input-field field-name="AnnualRevenue"></lightning-input-field>
+                <lightning-button type="submit" label="Save"></lightning-button>
+            </lightning-record-edit-form>
+
+            <lightning-input
+                label="Search contacts"
+                value={searchTerm}
+                onchange={handleSearchChange}>
+            </lightning-input>
+
+            <template lwc:if={isLoading}>
+                <lightning-spinner alternative-text="Loading"></lightning-spinner>
+            </template>
+            <template lwc:elseif={hasContacts}>
+                <ul>
+                    <template for:each={filteredContacts} for:item="contact">
+                        <li key={contact.Id}>
+                            <lightning-button
+                                variant="base"
+                                label={contact.Name}
+                                data-id={contact.Id}
+                                onclick={handleContactOpen}>
+                            </lightning-button>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+            <template lwc:else>
+                <p>No contacts yet.</p>
+            </template>
+
+            <lightning-button label="Refresh" onclick={handleRefresh}>
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

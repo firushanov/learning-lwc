@@ -1,0 +1,2 @@
+opp.StageName === 'Closed Won'   // value AND type — use this
+amount == '1000'                 // converts types first — avoid

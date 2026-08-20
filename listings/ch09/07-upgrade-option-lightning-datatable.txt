@@ -1,0 +1,5 @@
+// in the class: one object per column
+columns = [
+    { label: 'Name',  fieldName: 'Name' },
+    { label: 'Email', fieldName: 'Email', type: 'email' }
+];

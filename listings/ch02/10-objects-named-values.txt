@@ -1,0 +1,5 @@
+Account record
+↓
+JavaScript object
+↓
+account.Name

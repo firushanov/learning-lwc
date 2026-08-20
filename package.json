@@ -1,0 +1,14 @@
+{
+  "name": "learning-lwc",
+  "version": "1.0.0",
+  "description": "Companion code for Learning LWC by Firus Hanov",
+  "scripts": {
+    "test": "npm run test:unit",
+    "test:unit": "sfdx-lwc-jest",
+    "test:unit:watch": "sfdx-lwc-jest --watch",
+    "test:unit:coverage": "sfdx-lwc-jest --coverage"
+  },
+  "devDependencies": {
+    "@salesforce/sfdx-lwc-jest": "^7.0.0"
+  }
+}

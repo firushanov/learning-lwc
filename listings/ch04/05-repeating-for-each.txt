@@ -1,0 +1,7 @@
+contacts
+↓
+Ada     Ben     Cleo
+↓
+template repeats once per item
+↓
+Row     Row     Row

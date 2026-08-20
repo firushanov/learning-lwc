@@ -1,0 +1,17 @@
+<!-- Chapter 7 exercises
+     1. Name and Industry from getRecord
+     2. lightning-record-form for inline edit
+     3. Change the account name in the form and watch the panel update
+        (LDS cache refreshes every component showing that record) -->
+<template>
+    <lightning-card title={name} icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            <p>Industry: {industry}</p>
+            <lightning-record-form
+                record-id={recordId}
+                object-api-name="Account"
+                fields={fields}>
+            </lightning-record-form>
+        </div>
+    </lightning-card>
+</template>

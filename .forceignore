@@ -1,0 +1,8 @@
+# Ignore everything that isn't deployable metadata
+**/jsconfig.json
+**/.eslintrc.json
+.sfdx
+package.json
+listings/
+checkpoints/
+solutions/

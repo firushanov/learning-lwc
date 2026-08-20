@@ -1,0 +1,27 @@
+<!-- Chapter 4 exercises 1–3 — the Chapter 4 checkpoint template.
+     1. industry + annualRevenue with lightning-formatted-number
+     2. hasContacts + lwc:if / lwc:else
+     3. for:each over a hard-coded contacts array (unique key) -->
+<template>
+    <lightning-card title="Account 360" icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            <p><strong>{accountName}</strong></p>
+            <p>Industry: {industry}</p>
+            <lightning-formatted-number
+                value={annualRevenue}
+                format-style="currency"
+                currency-code="USD">
+            </lightning-formatted-number>
+            <template lwc:if={hasContacts}>
+                <ul>
+                    <template for:each={contacts} for:item="contact">
+                        <li key={contact.Id}>{contact.Name}</li>
+                    </template>
+                </ul>
+            </template>
+            <template lwc:else>
+                <p>No contacts yet.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>
