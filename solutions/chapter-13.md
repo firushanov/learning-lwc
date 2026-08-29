@@ -12,7 +12,7 @@
 
 2. **Add it to a record page and confirm everything works end to end.**
 
-   Setup → Object Manager → Account → Lightning Record Pages → Edit. Drag **account360** from *Custom* onto the page, Save, Activate. Open an Account that has contacts: you should see the name in the card title, the industry/revenue form, a searchable contact list, navigation on each name, and a Refresh button.
+   Setup → Object Manager → Account → Lightning Record Pages → Edit. Drag **Account 360** from *Custom* onto the page, Save, Activate. Open an Account that has contacts: you should see the name in the card title, the industry/revenue form, a searchable contact list, navigation on each name, and a Refresh button.
 
 3. **Make one improvement, redeploy, and verify the change.**
 

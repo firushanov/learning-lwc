@@ -37,7 +37,7 @@ sf apex run test --result-format human --wait 10
 ```
 
 Then add the component to a page: **Setup → Object Manager → Account → Lightning Record
-Pages**, open a page in the Lightning App Builder, and drag **account360** from the
+Pages**, open a page in the Lightning App Builder, and drag **Account 360** from the
 *Custom* palette onto it. Save, activate, and open any Account record.
 
 To run the Jest tests:

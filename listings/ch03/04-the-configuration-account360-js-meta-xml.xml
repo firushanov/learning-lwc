@@ -2,6 +2,7 @@
 <LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
     <apiVersion>67.0</apiVersion>   <!-- tracks your org's release -->
     <isExposed>true</isExposed>
+    <masterLabel>Account 360</masterLabel>
     <targets>
         <target>lightning__RecordPage</target>
     </targets>

@@ -1,6 +1,7 @@
 <!-- Chapter 6 exercises — side example (Account 360 stays one component).
      1. Parent sets the child's @api contactId
      2. Parent listens for contactselect
-     3. Handler reads event.detail (the book uses a bare Id; many orgs use { contactId }) -->
+     3. Handler reads event.detail.contactId (the payload is an object so
+        the event can carry more fields later) -->
 <c-contact-detail contact-id={selectedId}></c-contact-detail>
 <c-contact-list oncontactselect={handleSelect}></c-contact-list>

@@ -1,4 +1,6 @@
 # Ignore everything that isn't deployable metadata
+**/__tests__/**
+**/jest.config.js
 **/jsconfig.json
 **/.eslintrc.json
 .sfdx
